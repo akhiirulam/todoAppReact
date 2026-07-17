@@ -33,7 +33,6 @@ function App() {
   const handleDelete = (id) => {
     setTodos(todos.filter((todo) => todo.id !== id));
 
-    // Optional: cancel editing if the edited task is deleted
     if (editId === id) {
       setIsEditing(false);
       setEditId(null);
